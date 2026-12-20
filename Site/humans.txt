@@ -1,0 +1,14 @@
+/* TEAM */
+Developer: Nebuff (Rumi / Asumi)
+Contact: nebuff@proton.me
+GitHub: https://github.com/nebuff
+Bluesky: https://bsky.app/profile/nebuff.bsky.social
+Last.fm: https://www.last.fm/user/nebuff
+
+/* SITE */
+Last update: 2026/12/20
+Standards: HTML5, CSS3, ES2020
+Components: Vanilla architecture, no build step
+Theme: KDE Plasma / Breeze Dark
+Wallpaper: "Scarlet Tree" by axo1otl, CC BY-SA 4.0 — https://invent.kde.org/plasma/plasma-workspace-wallpapers
+Profile picture: Nebuff's avatar artwork

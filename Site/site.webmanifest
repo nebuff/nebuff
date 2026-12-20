@@ -1,0 +1,23 @@
+{
+  "name": "Nebuff",
+  "short_name": "Nebuff",
+  "description": "Making silly things for the internet.",
+  "icons": [
+    {
+      "src": "/assets/pfp.jpg",
+      "sizes": "460x460",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "theme_color": "#232629",
+  "background_color": "#1b1e20",
+  "display": "standalone",
+  "start_url": "/"
+}

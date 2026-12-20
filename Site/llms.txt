@@ -1,0 +1,21 @@
+# Nebuff
+
+> Nebuff (also Rumi / Asumi) makes silly things for the internet. Programmer writing Rust, Go, and JavaScript, with an interest in frontend design.
+
+## Projects
+- [Napture](https://github.com/nebuff/Napture) — A fast, lightweight, privacy-focused browser built for being silly on the internet. Website: https://napture.xyz/
+- [Grimoire Scribe](https://github.com/grimoire-notes/grimoire-scribe) — A handwriting notebook for the jailbroken Kindle Scribe, built with Gantan1998.
+- [Gri Calc](https://github.com/grimoire-notes/gri-calc) — A calculator widget for Grimoire.
+- [NEBOT](https://github.com/nebuff/NEBOT) — A Discord bot by Nebuff.
+
+## Elsewhere
+- [GitHub](https://github.com/nebuff)
+- [Bluesky](https://bsky.app/profile/nebuff.bsky.social)
+- [Last.fm](https://www.last.fm/user/nebuff)
+- [pronouns.page](https://en.pronouns.page/@nebuff)
+- [Email](mailto:nebuff@proton.me)
+
+## Site
+- Built with vanilla HTML, CSS, and JavaScript. No build step.
+- Theme: KDE Breeze Dark desktop with the Scarlet Tree wallpaper.
+- Wallpaper credit: "Scarlet Tree" by axo1otl, licensed CC BY-SA 4.0, the KDE Plasma default wallpaper.
